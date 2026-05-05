@@ -1,0 +1,7 @@
+C:\Users\lab_services_student\source\repos\ICE2\ICE2\bin\Debug\ICE2.exe.config
+C:\Users\lab_services_student\source\repos\ICE2\ICE2\bin\Debug\ICE2.exe
+C:\Users\lab_services_student\source\repos\ICE2\ICE2\bin\Debug\ICE2.pdb
+C:\Users\lab_services_student\source\repos\ICE2\ICE2\obj\Debug\ICE2.csproj.AssemblyReference.cache
+C:\Users\lab_services_student\source\repos\ICE2\ICE2\obj\Debug\ICE2.csproj.CoreCompileInputs.cache
+C:\Users\lab_services_student\source\repos\ICE2\ICE2\obj\Debug\ICE2.exe
+C:\Users\lab_services_student\source\repos\ICE2\ICE2\obj\Debug\ICE2.pdb
